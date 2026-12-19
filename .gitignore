@@ -1,0 +1,15 @@
+# Sumatra 本機設定與實驗紀錄
+sumatra/.smt/
+
+# Python 暫存檔
+__pycache__/
+*.py[cod]
+
+# Python 虛擬環境
+venv/
+.venv/
+env/
+
+# 系統檔案
+.DS_Store
+Thumbs.db
