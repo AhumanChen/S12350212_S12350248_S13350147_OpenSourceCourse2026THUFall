@@ -13,3 +13,7 @@ env/
 # 系統檔案
 .DS_Store
 Thumbs.db
+
+# Attractor Studio (repository root): Sumatra records and rendered images
+/.smt/
+/Data/

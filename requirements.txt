@@ -1,0 +1,20 @@
+# Exact versions: Sumatra records them, and they are part of what makes a re-render match.
+sumatra[default]==0.8.1
+numpy==2.5.5
+numba==0.68.1
+pillow==13.0.0
+# Pulled in by the packages above
+asgiref==3.13.0
+django==5.2.20
+docutils==0.23.1
+gitdb==4.0.12
+gitpython==3.2.1
+httplib2==0.32.1
+llvmlite==0.50.0
+packaging==26.4
+parameters==0.2.1
+pyparsing==3.3.3
+pyyaml==6.0.5
+setuptools==84.2.1
+smmap==5.0.3
+sqlparse==0.6.1
