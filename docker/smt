@@ -1,0 +1,11 @@
+#!/bin/sh
+# Sumatra's own smt, plus one fix: "smt repeat" and "smt run --version" check out a
+# commit and leave Git there with no branch, so later commits would be easy to lose.
+# This goes back to the branch you were on.
+branch=$(git symbolic-ref --quiet --short HEAD)
+/usr/local/bin/smt "$@"
+status=$?
+if [ -n "$branch" ] && ! git symbolic-ref --quiet HEAD >/dev/null; then
+    git switch --quiet "$branch"
+fi
+exit $status

@@ -1,0 +1,20 @@
+{
+    "name": "dejong-neon",
+    "attractor": "dejong",
+    "a": 1.4,
+    "b": -2.3,
+    "c": 2.4,
+    "d": -2.1,
+    "width": 960,
+    "height": 540,
+    "scale": 1,
+    "samples_per_pixel": 100,
+    "seed": 1,
+    "margin": 0.04,
+    "rotate": false,
+    "exposure": 6.0,
+    "white": 12.0,
+    "gamma": 1.0,
+    "background": "#07030f",
+    "palette": ["#3d1dff", "#b026ff", "#ff2bd6", "#ff8a3d", "#3dfff0"]
+}

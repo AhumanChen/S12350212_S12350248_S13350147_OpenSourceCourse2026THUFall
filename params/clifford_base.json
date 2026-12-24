@@ -1,0 +1,20 @@
+{
+    "name": "clifford",
+    "attractor": "clifford",
+    "a": -1.4,
+    "b": 1.6,
+    "c": 1.0,
+    "d": 0.7,
+    "width": 960,
+    "height": 540,
+    "scale": 1,
+    "samples_per_pixel": 100,
+    "seed": 1,
+    "margin": 0.04,
+    "rotate": false,
+    "exposure": 6.0,
+    "white": 12.0,
+    "gamma": 1.0,
+    "background": "#0b0d14",
+    "palette": ["#2b4c7e", "#5fa8b8", "#f2e3c2", "#f0a35e", "#c8473c"]
+}

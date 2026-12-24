@@ -1,0 +1,31 @@
+#!/usr/local/bin/python
+"""Re-render a recorded image at 4K: promote LABEL [name=value ...]
+
+Takes the parameters and the commit from the Sumatra record, so it works however the
+draft was made and whatever has changed since. The default is scale=4, which turns a
+960x540 draft into 3840x2160. Use "last" for the most recent run.
+"""
+
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+if len(sys.argv) < 2 or sys.argv[1].startswith("-"):
+    sys.exit(__doc__)
+
+from sumatra.projects import load_project
+
+label, overrides = sys.argv[1], sys.argv[2:] or ["scale=4"]
+project = load_project()
+try:
+    record = project.most_recent() if label == "last" else project.get_record(label)
+except Exception:
+    sys.exit(f"No record called '{label}'. Run 'smt list' to see them.")
+
+with tempfile.TemporaryDirectory() as folder:
+    parameters = Path(folder) / "parameters.json"
+    record.parameters.save(str(parameters))
+    sys.exit(subprocess.call([
+        "smt", "run", "--version", record.version, "--tag", "final",
+        "--reason", f"Final of {record.label}", str(parameters), *overrides]))
